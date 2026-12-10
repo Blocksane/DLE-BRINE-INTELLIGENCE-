@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, code, or figures, please cite it as below."
+title: "DLE Brine Intelligence: Geochemical Screening Datasets, Validation Outputs, and Figures for Oilfield Lithium Brines"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - family-names: "Olanihun"
+    given-names: "Maroof Ajadi"
+    affiliation: "Department of Geology and Mineral Science, University of Ilorin, Nigeria"
+    # orcid: "https://orcid.org/0009-0001-7614-4786"
+repository-code: "https://github.com/Blocksane/DLE-BRINE-INTELLIGENCE-"
+license: "CC-BY-4.0"
+keywords:
+  - "Direct Lithium Extraction"
+  - "Oilfield Brines"
+  - "Produced Water"
+  - "Geochemistry"
+  - "Machine Learning"
+  - "Conformal Prediction"
+  - "Niger Delta"
+references:
+  - type: dataset
+    title: "U.S. Geological Survey National Produced Waters Geochemical Database (ver. 3.0)"
+    doi: "10.5066/P9DSRCZJ"
